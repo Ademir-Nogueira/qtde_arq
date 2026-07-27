@@ -1,0 +1,854 @@
+﻿Nome;UF;Regional-Nome;Qtde-AU Ativos;Geocódigo
+Rio Espera;MG;Zona da Mata e Vertentes;0;3155207
+Iapu;MG;Leste de Minas;3;3129301
+Alfredo Vasconcelos;MG;Zona da Mata e Vertentes;1;3101631
+Matias Barbosa;MG;Zona da Mata e Vertentes;5;3140803
+Coração de Jesus;MG;Norte de Minas;4;3118809
+Estiva;MG;Sul de Minas;9;3124500
+Virgínia;MG;Sul de Minas;0;3171709
+Campo do Meio;MG;Sul de Minas;8;3111309
+Francisco Dumont;MG;Norte de Minas;1;3126604
+Miraí;MG;Zona da Mata e Vertentes;5;3142205
+Taiobeiras;MG;Norte de Minas;21;3168002
+São Francisco do Glória;MG;Zona da Mata e Vertentes;4;3161403
+Ponte Nova;MG;Zona da Mata e Vertentes;32;3152105
+Arceburgo;MG;Sul de Minas;5;3104106
+Tombos;MG;Zona da Mata e Vertentes;3;3169208
+Andrelândia;MG;Sul de Minas;7;3102803
+Santana do Paraíso;MG;Leste de Minas;22;3158953
+Itapecerica;MG;Central;14;3133501
+Conceição de Ipanema;MG;Leste de Minas;0;3117405
+Montes Claros;MG;Norte de Minas;605;3143302
+Ipatinga;MG;Leste de Minas;295;3131307
+Ibirité;MG;Central;37;3129806
+Monte Belo;MG;Sul de Minas;4;3143005
+Cruzília;MG;Sul de Minas;10;3120805
+Três Pontas;MG;Sul de Minas;43;3169406
+Itatiaiuçu;MG;Central;5;3133709
+Barão de Cocais;MG;Leste de Minas;16;3105400
+Alpinópolis;MG;Sul de Minas;9;3101904
+Nova Resende;MG;Sul de Minas;12;3145109
+Pains;MG;Central;5;3146503
+São José da Barra;MG;Sul de Minas;2;3162948
+Careaçu;MG;Sul de Minas;1;3113602
+Itanhandu;MG;Sul de Minas;14;3133105
+Viçosa;MG;Zona da Mata e Vertentes;150;3171303
+Juiz de Fora;MG;Zona da Mata e Vertentes;1009;3136702
+Conquista;MG;Triângulo Mineiro e Alto Paranaíba;2;3118205
+Contagem;MG;Central;490;3118601
+Lagoa Grande;MG;Triângulo Mineiro e Alto Paranaíba;1;3137536
+Boa Esperança;MG;Sul de Minas;32;3107109
+Borda da Mata;MG;Sul de Minas;13;3108305
+Catas Altas;MG;Leste de Minas;8;3115359
+Lambari;MG;Sul de Minas;10;3137809
+Minas Novas;MG;Norte de Minas;9;3141801
+Conceição do Rio Verde;MG;Sul de Minas;6;3117702
+Sacramento;MG;Triângulo Mineiro e Alto Paranaíba;18;3156908
+Pará de Minas;MG;Central;144;3147105
+Paraisópolis;MG;Sul de Minas;16;3147303
+Campina Verde;MG;Triângulo Mineiro e Alto Paranaíba;4;3111101
+Belo Horizonte;MG;Central;6456;3106200
+Congonhas;MG;Central;48;3118007
+São Francisco;MG;Norte de Minas;15;3161106
+Frutal;MG;Triângulo Mineiro e Alto Paranaíba;28;3127107
+Ouro Fino;MG;Sul de Minas;23;3146008
+Tiradentes;MG;Zona da Mata e Vertentes;19;3168804
+Nova Serrana;MG;Central;96;3145208
+Cachoeira de Minas;MG;Sul de Minas;10;3109709
+Mateus Leme;MG;Central;20;3140704
+Brumadinho;MG;Central;65;3109006
+Buritizeiro;MG;Norte de Minas;9;3109402
+Araguari;MG;Triângulo Mineiro e Alto Paranaíba;83;3103504
+Muriaé;MG;Zona da Mata e Vertentes;171;3143906
+Mantena;MG;Leste de Minas;20;3139607
+Pedro Leopoldo;MG;Central;53;3149309
+Ibiraci;MG;Sul de Minas;4;3129707
+Nanuque;MG;Leste de Minas;6;3144300
+Cássia;MG;Sul de Minas;12;3115102
+Jaboticatubas;MG;Central;9;3134608
+Campo Belo;MG;Central;42;3111200
+Itapeva;MG;Sul de Minas;5;3133600
+São Sebastião do Paraíso;MG;Sul de Minas;61;3164704
+Araçuaí;MG;Norte de Minas;7;3103405
+Patrocínio;MG;Triângulo Mineiro e Alto Paranaíba;79;3148103
+Rio Doce;MG;Zona da Mata e Vertentes;0;3155009
+Ouro Preto;MG;Central;144;3146107
+Lagoa da Prata;MG;Central;68;3137205
+São Pedro do Suaçuí;MG;Leste de Minas;0;3164100
+Verdelândia;MG;Norte de Minas;1;3171030
+Rio Acima;MG;Central;10;3154804
+Jaíba;MG;Norte de Minas;12;3135050
+Silveirânia;MG;Zona da Mata e Vertentes;0;3167301
+São Pedro dos Ferros;MG;Zona da Mata e Vertentes;0;3164001
+Lagamar;MG;Triângulo Mineiro e Alto Paranaíba;1;3137106
+Congonhal;MG;Sul de Minas;5;3117900
+Divisópolis;MG;Norte de Minas;1;3122454
+Carmo de Minas;MG;Sul de Minas;9;3114105
+Entre Rios de Minas;MG;Central;11;3123908
+Arantina;MG;Sul de Minas;2;3103603
+Monte Sião;MG;Sul de Minas;17;3143401
+São João del Rei;MG;Zona da Mata e Vertentes;131;3162500
+Mato Verde;MG;Norte de Minas;1;3141009
+Monte Alegre de Minas;MG;Triângulo Mineiro e Alto Paranaíba;2;3142809
+Piranga;MG;Zona da Mata e Vertentes;3;3150802
+Pratápolis;MG;Sul de Minas;0;3152907
+Reduto;MG;Zona da Mata e Vertentes;3;3154150
+Santo Antônio do Jacinto;MG;Norte de Minas;0;3160306
+Belmiro Braga;MG;Zona da Mata e Vertentes;2;3106101
+Vazante;MG;Triângulo Mineiro e Alto Paranaíba;11;3171006
+Uberaba;MG;Triângulo Mineiro e Alto Paranaíba;424;3170107
+Timóteo;MG;Leste de Minas;119;3168705
+Alvinópolis;MG;Leste de Minas;7;3102308
+Manhumirim;MG;Zona da Mata e Vertentes;22;3139508
+Resende Costa;MG;Zona da Mata e Vertentes;12;3154200
+Itaú de Minas;MG;Sul de Minas;6;3133758
+Monte Santo de Minas;MG;Sul de Minas;20;3143203
+Santa Rita do Sapucaí;MG;Sul de Minas;29;3159605
+Carbonita;MG;Norte de Minas;3;3113503
+Alterosa;MG;Sul de Minas;8;3102001
+Esmeraldas;MG;Central;12;3124104
+Unaí;MG;Norte de Minas;40;3170404
+Rio Casca;MG;Zona da Mata e Vertentes;3;3154903
+Elói Mendes;MG;Sul de Minas;21;3123601
+Governador Valadares;MG;Leste de Minas;333;3127701
+Extrema;MG;Sul de Minas;39;3125101
+Heliodora;MG;Sul de Minas;4;3129202
+Curvelo;MG;Central;31;3120904
+Papagaios;MG;Central;13;3146909
+Nova Era;MG;Leste de Minas;12;3144706
+Moema;MG;Central;2;3142403
+São Gonçalo do Abaeté;MG;Triângulo Mineiro e Alto Paranaíba;1;3161700
+Natalândia;MG;Norte de Minas;0;3144375
+José Raydan;MG;Leste de Minas;0;3136553
+Casa Grande;MG;Central;0;3114907
+Jequitibá;MG;Central;1;3135704
+São Gonçalo do Rio Abaixo;MG;Leste de Minas;6;3161908
+Varginha;MG;Sul de Minas;188;3170701
+Pirapetinga;MG;Zona da Mata e Vertentes;2;3151107
+Itabirito;MG;Central;73;3131901
+Lavras;MG;Sul de Minas;121;3138203
+Itamonte;MG;Sul de Minas;5;3133006
+Monte Azul;MG;Norte de Minas;2;3142908
+Cajuri;MG;Zona da Mata e Vertentes;0;3110202
+Bom Jardim de Minas;MG;Sul de Minas;5;3107505
+Carmópolis de Minas;MG;Central;19;3114501
+Dom Joaquim;MG;Leste de Minas;0;3122603
+Ibiracatu;MG;Norte de Minas;0;3129657
+Jordânia;MG;Norte de Minas;0;3136504
+Formoso;MG;Norte de Minas;0;3126208
+Divino das Laranjeiras;MG;Leste de Minas;1;3122108
+Matutina;MG;Triângulo Mineiro e Alto Paranaíba;1;3141207
+Lajinha;MG;Zona da Mata e Vertentes;10;3137700
+Teófilo Otoni;MG;Leste de Minas;79;3168606
+Espera Feliz;MG;Zona da Mata e Vertentes;19;3124203
+Bocaina de Minas;MG;Sul de Minas;0;3107208
+Astolfo Dutra;MG;Zona da Mata e Vertentes;2;3104601
+Tabuleiro;MG;Zona da Mata e Vertentes;0;3167905
+Guaraciaba;MG;Zona da Mata e Vertentes;0;3128204
+Santo Antônio do Aventureiro;MG;Zona da Mata e Vertentes;0;3160009
+Madre de Deus de Minas;MG;Zona da Mata e Vertentes;2;3139102
+Seritinga;MG;Sul de Minas;1;3166402
+Capitão Enéas;MG;Norte de Minas;2;3112703
+Caputira;MG;Zona da Mata e Vertentes;0;3112901
+Teixeiras;MG;Zona da Mata e Vertentes;7;3168507
+Itambacuri;MG;Leste de Minas;2;3132701
+Carneirinho;MG;Triângulo Mineiro e Alto Paranaíba;3;3114550
+Caldas;MG;Sul de Minas;13;3110301
+Goianá;MG;Zona da Mata e Vertentes;2;3127388
+Guapé;MG;Sul de Minas;6;3128105
+Guarará;MG;Zona da Mata e Vertentes;1;3128501
+Jequitinhonha;MG;Norte de Minas;4;3135803
+Ituiutaba;MG;Triângulo Mineiro e Alto Paranaíba;47;3134202
+Paraopeba;MG;Central;14;3147402
+Delfinópolis;MG;Sul de Minas;5;3121209
+Morada Nova de Minas;MG;Central;3;3143500
+Bocaiúva;MG;Norte de Minas;31;3107307
+Itaúna;MG;Central;201;3133808
+Leandro Ferreira;MG;Central;1;3138302
+Conselheiro Lafaiete;MG;Central;98;3118304
+Rio Piracicaba;MG;Leste de Minas;7;3155702
+Bom Despacho;MG;Central;74;3107406
+Abadia dos Dourados;MG;Triângulo Mineiro e Alto Paranaíba;1;3100104
+Matipó;MG;Zona da Mata e Vertentes;6;3140902
+Poços de Caldas;MG;Sul de Minas;356;3151800
+Rio do Prado;MG;Norte de Minas;0;3155108
+Barbacena;MG;Zona da Mata e Vertentes;111;3105608
+Conceição do Mato Dentro;MG;Leste de Minas;6;3117504
+Piranguçu;MG;Sul de Minas;1;3150901
+Machacalis;MG;Leste de Minas;2;3138906
+Martinho Campos;MG;Central;11;3140506
+Mercês;MG;Zona da Mata e Vertentes;5;3141603
+Paracatu;MG;Triângulo Mineiro e Alto Paranaíba;47;3147006
+Pirapora;MG;Norte de Minas;18;3151206
+Santa Bárbara do Tugúrio;MG;Zona da Mata e Vertentes;2;3157302
+Senador Amaral;MG;Sul de Minas;2;3165578
+São Sebastião do Maranhão;MG;Leste de Minas;0;3164506
+Gouveia;MG;Central;1;3127602
+Aracitaba;MG;Zona da Mata e Vertentes;0;3103306
+Silvianópolis;MG;Sul de Minas;2;3167400
+Leopoldina;MG;Zona da Mata e Vertentes;39;3138401
+Divisa Nova;MG;Sul de Minas;2;3122405
+São João da Mata;MG;Sul de Minas;3;3162302
+Alvarenga;MG;Leste de Minas;0;3102209
+Rio Manso;MG;Central;1;3155306
+Guarani;MG;Zona da Mata e Vertentes;1;3128402
+Cabeceira Grande;MG;Norte de Minas;0;3109451
+Aguanil;MG;Central;0;3100807
+Cambuquira;MG;Sul de Minas;6;3110707
+Coronel Xavier Chaves;MG;Zona da Mata e Vertentes;1;3119708
+Natércia;MG;Sul de Minas;3;3144409
+Vespasiano;MG;Central;38;3171204
+Dom Silvério;MG;Zona da Mata e Vertentes;0;3122702
+Vargem Grande do Rio Pardo;MG;Norte de Minas;2;3170651
+Pirajuba;MG;Triângulo Mineiro e Alto Paranaíba;2;3150703
+Caparaó;MG;Zona da Mata e Vertentes;1;3112109
+Caratinga;MG;Leste de Minas;74;3113404
+São Joaquim de Bicas;MG;Central;15;3162922
+Veredinha;MG;Norte de Minas;1;3171071
+Manhuaçu;MG;Zona da Mata e Vertentes;139;3139409
+Dores do Indaiá;MG;Central;10;3123205
+Alto Rio Doce;MG;Zona da Mata e Vertentes;0;3102100
+Caranaíba;MG;Zona da Mata e Vertentes;0;3113107
+Rosário da Limeira;MG;Zona da Mata e Vertentes;4;3156452
+Água Comprida;MG;Triângulo Mineiro e Alto Paranaíba;0;3100708
+Botumirim;MG;Norte de Minas;0;3108503
+Berizal;MG;Norte de Minas;0;3106655
+São José do Alegre;MG;Sul de Minas;1;3163201
+Setubinha;MG;Leste de Minas;1;3165552
+Santa Bárbara do Leste;MG;Zona da Mata e Vertentes;2;3157252
+Berilo;MG;Norte de Minas;1;3106507
+Gonzaga;MG;Leste de Minas;2;3127503
+Santo Antônio do Amparo;MG;Central;2;3159902
+Piranguinho;MG;Sul de Minas;5;3151008
+Barra Longa;MG;Zona da Mata e Vertentes;2;3105707
+Queluzito;MG;Central;0;3153806
+Santa Maria do Suaçuí;MG;Leste de Minas;0;3158201
+Comendador Gomes;MG;Triângulo Mineiro e Alto Paranaíba;0;3116902
+Bonfim;MG;Central;4;3108107
+Fama;MG;Sul de Minas;2;3125200
+São José do Jacuri;MG;Leste de Minas;0;3163508
+Chácara;MG;Zona da Mata e Vertentes;1;3115904
+Itinga;MG;Norte de Minas;1;3134004
+Piedade do Rio Grande;MG;Zona da Mata e Vertentes;1;3150307
+Salto da Divisa;MG;Norte de Minas;1;3157104
+Bandeira;MG;Norte de Minas;0;3105202
+Itambé do Mato Dentro;MG;Leste de Minas;2;3132800
+Serrania;MG;Sul de Minas;3;3166907
+Gameleiras;MG;Norte de Minas;0;3127339
+Serra do Salitre;MG;Triângulo Mineiro e Alto Paranaíba;6;3166808
+Bonfinópolis de Minas;MG;Norte de Minas;3;3108206
+Ladainha;MG;Leste de Minas;0;3137007
+Amparo do Serra;MG;Zona da Mata e Vertentes;0;3102506
+Claraval;MG;Sul de Minas;1;3116407
+Janaúba;MG;Norte de Minas;71;3135100
+Brás Pires;MG;Zona da Mata e Vertentes;0;3108701
+Oratórios;MG;Zona da Mata e Vertentes;0;3145851
+Rio Vermelho;MG;Leste de Minas;1;3156007
+Crucilândia;MG;Central;4;3120607
+Coqueiral;MG;Sul de Minas;8;3118700
+Delfim Moreira;MG;Sul de Minas;2;3121100
+Ubá;MG;Zona da Mata e Vertentes;64;3169901
+Oliveira Fortes;MG;Zona da Mata e Vertentes;0;3145703
+Arapuá;MG;Triângulo Mineiro e Alto Paranaíba;2;3103801
+Taquaraçu de Minas;MG;Leste de Minas;1;3168309
+Passa Quatro;MG;Sul de Minas;10;3147600
+Novo Cruzeiro;MG;Norte de Minas;2;3145307
+Bicas;MG;Zona da Mata e Vertentes;7;3106903
+Santana do Deserto;MG;Zona da Mata e Vertentes;2;3158607
+Ibiá;MG;Triângulo Mineiro e Alto Paranaíba;7;3129509
+Arinos;MG;Norte de Minas;1;3104502
+Jacinto;MG;Norte de Minas;1;3134707
+Carmo do Cajuru;MG;Central;25;3114204
+Virgem da Lapa;MG;Norte de Minas;4;3171600
+Machado;MG;Sul de Minas;24;3139003
+Bom Sucesso;MG;Central;4;3108008
+Senador Firmino;MG;Zona da Mata e Vertentes;6;3165701
+Antônio Carlos;MG;Zona da Mata e Vertentes;3;3102902
+Dores de Campos;MG;Zona da Mata e Vertentes;12;3123007
+Pedra Azul;MG;Norte de Minas;2;3148707
+Bueno Brandão;MG;Sul de Minas;8;3109105
+Cipotânea;MG;Zona da Mata e Vertentes;0;3116308
+Bom Jesus do Amparo;MG;Leste de Minas;2;3107703
+Perdizes;MG;Triângulo Mineiro e Alto Paranaíba;9;3149804
+Patos de Minas;MG;Triângulo Mineiro e Alto Paranaíba;175;3148004
+Sapucaí-Mirim;MG;Sul de Minas;1;3165404
+Santa Margarida;MG;Zona da Mata e Vertentes;2;3157906
+Cambuí;MG;Sul de Minas;31;3110608
+Iturama;MG;Triângulo Mineiro e Alto Paranaíba;25;3134400
+Carmo do Rio Claro;MG;Sul de Minas;17;3114402
+Ipuiúna;MG;Sul de Minas;9;3131505
+Japaraíba;MG;Central;6;3135308
+Engenheiro Caldas;MG;Leste de Minas;9;3123700
+Guanhães;MG;Leste de Minas;28;3128006
+Cataguases;MG;Zona da Mata e Vertentes;54;3115300
+Alto Jequitibá;MG;Zona da Mata e Vertentes;9;3153509
+Raul Soares;MG;Zona da Mata e Vertentes;3;3154002
+Caeté;MG;Central;21;3110004
+Areado;MG;Sul de Minas;14;3104304
+Campos Gerais;MG;Sul de Minas;9;3111606
+Bambuí;MG;Sul de Minas;17;3105103
+João Pinheiro;MG;Triângulo Mineiro e Alto Paranaíba;24;3136306
+Nepomuceno;MG;Sul de Minas;9;3144607
+Prata;MG;Triângulo Mineiro e Alto Paranaíba;3;3152808
+Ipanema;MG;Leste de Minas;8;3131208
+São Gonçalo do Sapucaí;MG;Sul de Minas;13;3162005
+Porteirinha;MG;Norte de Minas;15;3152204
+Camanducaia;MG;Sul de Minas;10;3110509
+Itaobim;MG;Norte de Minas;2;3133303
+Joaíma;MG;Norte de Minas;1;3136009
+Itajubá;MG;Sul de Minas;47;3132404
+Manga;MG;Norte de Minas;10;3139300
+Santa Juliana;MG;Triângulo Mineiro e Alto Paranaíba;6;3157708
+Lagoa Santa;MG;Central;146;3137601
+Jacutinga;MG;Sul de Minas;16;3134905
+Nova Ponte;MG;Triângulo Mineiro e Alto Paranaíba;6;3145000
+Capinópolis;MG;Triângulo Mineiro e Alto Paranaíba;1;3112604
+Almenara;MG;Norte de Minas;12;3101706
+Campos Altos;MG;Triângulo Mineiro e Alto Paranaíba;6;3111507
+Mutum;MG;Leste de Minas;6;3144003
+Mar de Espanha;MG;Zona da Mata e Vertentes;11;3139805
+Fronteira dos Vales;MG;Leste de Minas;0;3127057
+Simonésia;MG;Zona da Mata e Vertentes;6;3167608
+Senhora do Porto;MG;Leste de Minas;0;3166105
+Candeias;MG;Central;4;3112000
+Rio Pomba;MG;Zona da Mata e Vertentes;14;3155801
+Pompéu;MG;Central;20;3152006
+Nova Porteirinha;MG;Norte de Minas;5;3145059
+Alto Caparaó;MG;Zona da Mata e Vertentes;7;3102050
+Ressaquinha;MG;Zona da Mata e Vertentes;1;3154408
+Medina;MG;Norte de Minas;5;3141405
+Conceição do Pará;MG;Central;2;3117603
+Durandé;MG;Zona da Mata e Vertentes;1;3123528
+Aricanduva;MG;Norte de Minas;2;3104452
+Canápolis;MG;Triângulo Mineiro e Alto Paranaíba;3;3111804
+Alfenas;MG;Sul de Minas;105;3101607
+Arcos;MG;Central;44;3104205
+Campanha;MG;Sul de Minas;9;3110905
+Couto de Magalhães de Minas;MG;Central;1;3120102
+Patrocínio do Muriaé;MG;Zona da Mata e Vertentes;2;3148202
+Santos Dumont;MG;Zona da Mata e Vertentes;15;3160702
+Três Corações;MG;Sul de Minas;48;3169307
+Maria da Fé;MG;Sul de Minas;4;3139904
+São Brás do Suaçuí;MG;Central;4;3160900
+Ferros;MG;Leste de Minas;1;3125903
+Capitólio;MG;Sul de Minas;7;3112802
+Santa Rita de Jacutinga;MG;Zona da Mata e Vertentes;3;3159308
+São Miguel do Anta;MG;Zona da Mata e Vertentes;2;3163805
+Córrego do Bom Jesus;MG;Sul de Minas;2;3119906
+Rio Novo;MG;Zona da Mata e Vertentes;7;3155405
+Grupiara;MG;Triângulo Mineiro e Alto Paranaíba;0;3127909
+Igaratinga;MG;Central;10;3130200
+Catas Altas da Noruega;MG;Central;3;3115409
+Tupaciguara;MG;Triângulo Mineiro e Alto Paranaíba;10;3169604
+Braúnas;MG;Leste de Minas;0;3108800
+Itamogi;MG;Sul de Minas;4;3132909
+Medeiros;MG;Sul de Minas;1;3141306
+Ervália;MG;Zona da Mata e Vertentes;6;3124005
+Santana de Pirapama;MG;Central;0;3158508
+Biquinhas;MG;Central;4;3107000
+Várzea da Palma;MG;Norte de Minas;11;3170800
+Além Paraíba;MG;Zona da Mata e Vertentes;12;3101508
+Araújos;MG;Central;10;3103900
+São Roque de Minas;MG;Sul de Minas;8;3164308
+Paraguaçu;MG;Sul de Minas;14;3147204
+Coimbra;MG;Zona da Mata e Vertentes;3;3116704
+Brasília de Minas;MG;Norte de Minas;9;3108602
+Igarapé;MG;Central;51;3130101
+Abaeté;MG;Central;24;3100203
+Luislândia;MG;Norte de Minas;0;3138682
+Peçanha;MG;Leste de Minas;1;3148608
+São Geraldo;MG;Zona da Mata e Vertentes;3;3161502
+Mendes Pimentel;MG;Leste de Minas;3;3141504
+Olaria;MG;Zona da Mata e Vertentes;1;3145406
+Taparuba;MG;Leste de Minas;0;3168051
+Salinas;MG;Norte de Minas;23;3157005
+São José da Safira;MG;Leste de Minas;0;3163003
+Campo Florido;MG;Triângulo Mineiro e Alto Paranaíba;2;3111408
+Guaranésia;MG;Sul de Minas;3;3128303
+Itueta;MG;Leste de Minas;1;3134103
+Vargem Bonita;MG;Sul de Minas;2;3170602
+Ribeirão das Neves;MG;Central;59;3154606
+Datas;MG;Central;0;3121001
+Passos;MG;Sul de Minas;68;3147907
+Estrela do Indaiá;MG;Central;1;3124708
+Dom Bosco;MG;Norte de Minas;0;3122470
+Abre Campo;MG;Zona da Mata e Vertentes;12;3100302
+Tarumirim;MG;Leste de Minas;4;3168408
+José Gonçalves de Minas;MG;Norte de Minas;2;3136520
+Vieiras;MG;Zona da Mata e Vertentes;2;3171402
+Mariana;MG;Central;55;3140001
+Ouro Branco;MG;Central;31;3145901
+Bom Jesus da Penha;MG;Sul de Minas;4;3107604
+Santa Bárbara;MG;Leste de Minas;22;3157203
+João Monlevade;MG;Leste de Minas;67;3136207
+Piraúba;MG;Zona da Mata e Vertentes;7;3151305
+Uberlândia;MG;Triângulo Mineiro e Alto Paranaíba;1055;3170206
+Baependi;MG;Sul de Minas;15;3104908
+Muzambinho;MG;Sul de Minas;33;3144102
+Bonito de Minas;MG;Norte de Minas;0;3108255
+Joanésia;MG;Leste de Minas;0;3136108
+Senhora de Oliveira;MG;Zona da Mata e Vertentes;1;3166006
+Inconfidentes;MG;Sul de Minas;0;3130606
+Engenheiro Navarro;MG;Norte de Minas;2;3123809
+Açucena;MG;Leste de Minas;2;3100500
+Marilac;MG;Leste de Minas;2;3140100
+Capela Nova;MG;Zona da Mata e Vertentes;3;3112208
+Limeira do Oeste;MG;Triângulo Mineiro e Alto Paranaíba;6;3138625
+Santana da Vargem;MG;Sul de Minas;6;3158300
+Piracema;MG;Central;9;3150604
+Conselheiro Pena;MG;Leste de Minas;15;3118403
+Formiga;MG;Central;72;3126109
+Mário Campos;MG;Central;1;3140159
+Cabo Verde;MG;Sul de Minas;4;3109501
+Pedrinópolis;MG;Triângulo Mineiro e Alto Paranaíba;2;3149200
+Ewbank da Câmara;MG;Zona da Mata e Vertentes;1;3125002
+Ponto dos Volantes;MG;Norte de Minas;2;3152170
+Pitangui;MG;Central;28;3151404
+Caxambu;MG;Sul de Minas;20;3115508
+Ubaporanga;MG;Leste de Minas;2;3170057
+Munhoz;MG;Sul de Minas;0;3143807
+Coroaci;MG;Leste de Minas;3;3119203
+Santa Efigênia de Minas;MG;Leste de Minas;2;3157500
+Cordisburgo;MG;Central;2;3118908
+Serra dos Aimorés;MG;Leste de Minas;0;3166709
+Sobrália;MG;Leste de Minas;0;3167707
+Chapada do Norte;MG;Norte de Minas;0;3116100
+Capim Branco;MG;Central;3;3112505
+Águas Vermelhas;MG;Norte de Minas;1;3101003
+Congonhas do Norte;MG;Leste de Minas;1;3118106
+Lagoa Formosa;MG;Triângulo Mineiro e Alto Paranaíba;6;3137502
+Japonvar;MG;Norte de Minas;0;3135357
+Bela Vista de Minas;MG;Leste de Minas;4;3106002
+Santa Vitória;MG;Triângulo Mineiro e Alto Paranaíba;3;3159803
+Montalvânia;MG;Norte de Minas;4;3142700
+Soledade de Minas;MG;Sul de Minas;3;3167806
+Maripá de Minas;MG;Zona da Mata e Vertentes;2;3140209
+Serranos;MG;Sul de Minas;0;3167004
+Campo Azul;MG;Norte de Minas;0;3111150
+Itutinga;MG;Sul de Minas;1;3134509
+Tumiritinga;MG;Leste de Minas;0;3169505
+Águas Formosas;MG;Leste de Minas;4;3100906
+Bom Repouso;MG;Sul de Minas;2;3107901
+Ponto Chique;MG;Norte de Minas;0;3152131
+Itabirinha;MG;Leste de Minas;4;3131802
+Cascalho Rico;MG;Triângulo Mineiro e Alto Paranaíba;1;3115003
+Jenipapo de Minas;MG;Norte de Minas;3;3135456
+São José da Lapa;MG;Central;9;3162955
+Nova Belém;MG;Leste de Minas;0;3144672
+Espírito Santo do Dourado;MG;Sul de Minas;2;3124401
+Liberdade;MG;Sul de Minas;1;3138500
+Florestal;MG;Central;5;3126000
+São Gotardo;MG;Triângulo Mineiro e Alto Paranaíba;21;3162104
+Capelinha;MG;Norte de Minas;14;3112307
+São João Nepomuceno;MG;Zona da Mata e Vertentes;18;3162906
+Monte Carmelo;MG;Triângulo Mineiro e Alto Paranaíba;26;3143104
+Pouso Alegre;MG;Sul de Minas;204;3152501
+Tapira;MG;Triângulo Mineiro e Alto Paranaíba;3;3168101
+Bandeira do Sul;MG;Sul de Minas;6;3105301
+Inhapim;MG;Leste de Minas;7;3130903
+Sarzedo;MG;Central;25;3165537
+Brazópolis;MG;Sul de Minas;5;3108909
+Chapada Gaúcha;MG;Norte de Minas;3;3116159
+Antônio Prado de Minas;MG;Zona da Mata e Vertentes;4;3103108
+Serro;MG;Leste de Minas;5;3167103
+São João Evangelista;MG;Leste de Minas;8;3162807
+Barroso;MG;Zona da Mata e Vertentes;12;3105905
+Resplendor;MG;Leste de Minas;6;3154309
+São João do Paraíso;MG;Norte de Minas;5;3162708
+Conceição das Alagoas;MG;Triângulo Mineiro e Alto Paranaíba;9;3117306
+Presidente Olegário;MG;Triângulo Mineiro e Alto Paranaíba;5;3153400
+Botelhos;MG;Sul de Minas;13;3108404
+Cachoeira da Prata;MG;Central;1;3109600
+Carmo da Cachoeira;MG;Sul de Minas;5;3113909
+Carrancas;MG;Sul de Minas;4;3114600
+Conceição das Pedras;MG;Sul de Minas;1;3117207
+Carmo da Mata;MG;Central;2;3114006
+Iraí de Minas;MG;Triângulo Mineiro e Alto Paranaíba;2;3131604
+Visconde do Rio Branco;MG;Zona da Mata e Vertentes;23;3172004
+São Domingos do Prata;MG;Leste de Minas;17;3161007
+Palma;MG;Zona da Mata e Vertentes;1;3146701
+Diamantina;MG;Central;35;3121605
+Pimenta;MG;Central;9;3150505
+Monsenhor Paulo;MG;Sul de Minas;3;3142601
+Jequeri;MG;Zona da Mata e Vertentes;2;3135506
+Crisólita;MG;Leste de Minas;0;3120151
+Andradas;MG;Sul de Minas;47;3102605
+Passa Tempo;MG;Central;4;3147709
+Divinópolis;MG;Central;363;3122306
+Presidente Kubitschek;MG;Central;0;3153301
+Morro da Garça;MG;Central;0;3143609
+Sardoá;MG;Leste de Minas;6;3165503
+Piedade de Caratinga;MG;Leste de Minas;1;3150158
+Pedra do Indaiá;MG;Central;3;3148905
+Caetanópolis;MG;Central;4;3109907
+Pedra Dourada;MG;Zona da Mata e Vertentes;0;3149002
+Santa Cruz de Minas;MG;Zona da Mata e Vertentes;5;3157336
+Dom Cavati;MG;Leste de Minas;2;3122504
+Varzelândia;MG;Norte de Minas;4;3170909
+Divinolândia de Minas;MG;Leste de Minas;3;3122207
+Francisco Badaró;MG;Norte de Minas;1;3126505
+Santo Hipólito;MG;Central;0;3160603
+Alvorada de Minas;MG;Leste de Minas;0;3102407
+Franciscópolis;MG;Leste de Minas;0;3126752
+Paineiras;MG;Central;5;3146404
+São Francisco de Paula;MG;Central;1;3161205
+Dom Viçoso;MG;Sul de Minas;0;3122801
+Jequitaí;MG;Norte de Minas;2;3135605
+São Geraldo do Baixio;MG;Leste de Minas;0;3161650
+Cuparaque;MG;Leste de Minas;2;3120839
+Fruta de Leite;MG;Norte de Minas;0;3127073
+Curral de Dentro;MG;Norte de Minas;1;3120870
+Mirabela;MG;Norte de Minas;4;3142007
+Guaraciama;MG;Norte de Minas;0;3128253
+Pedras de Maria da Cruz;MG;Norte de Minas;2;3149150
+Felixlândia;MG;Central;2;3125705
+São João da Lagoa;MG;Norte de Minas;1;3162252
+Luminárias;MG;Sul de Minas;0;3138708
+São Félix de Minas;MG;Leste de Minas;0;3161056
+Indaiabira;MG;Norte de Minas;1;3130655
+Porto Firme;MG;Zona da Mata e Vertentes;3;3152303
+Riacho dos Machados;MG;Norte de Minas;3;3154507
+Pai Pedro;MG;Norte de Minas;2;3146552
+Nacip Raydan;MG;Leste de Minas;0;3144201
+São José do Goiabal;MG;Leste de Minas;1;3163409
+Ibertioga;MG;Zona da Mata e Vertentes;0;3129400
+Entre Folhas;MG;Leste de Minas;0;3123858
+Cristália;MG;Norte de Minas;0;3120300
+Riachinho;MG;Norte de Minas;0;3154457
+Dona Eusébia;MG;Zona da Mata e Vertentes;2;3122900
+Serra Azul de Minas;MG;Leste de Minas;0;3166501
+Sericita;MG;Zona da Mata e Vertentes;1;3166303
+Fortaleza de Minas;MG;Sul de Minas;0;3126307
+Divisa Alegre;MG;Norte de Minas;0;3122355
+Guimarânia;MG;Triângulo Mineiro e Alto Paranaíba;3;3128907
+Chiador;MG;Zona da Mata e Vertentes;0;3116209
+Caraí;MG;Norte de Minas;0;3113008
+Senador Modestino Gonçalves;MG;Central;0;3165909
+União de Minas;MG;Triângulo Mineiro e Alto Paranaíba;1;3170438
+São Sebastião do Rio Preto;MG;Leste de Minas;0;3164803
+Guidoval;MG;Zona da Mata e Vertentes;1;3128808
+Pedralva;MG;Sul de Minas;5;3149101
+Patis;MG;Norte de Minas;0;3147956
+Araçaí;MG;Central;0;3103207
+Passa-Vinte;MG;Sul de Minas;1;3147808
+Ibitiúra de Minas;MG;Sul de Minas;1;3129905
+Divino;MG;Zona da Mata e Vertentes;8;3122009
+Wenceslau Braz;MG;Sul de Minas;0;3172202
+Romaria;MG;Triângulo Mineiro e Alto Paranaíba;0;3156403
+Santo Antônio do Rio Abaixo;MG;Leste de Minas;0;3160504
+Santa Maria de Itabira;MG;Leste de Minas;8;3158003
+Nazareno;MG;Zona da Mata e Vertentes;4;3144508
+Piumhi;MG;Sul de Minas;29;3151503
+Cedro do Abaeté;MG;Central;2;3115607
+Santo Antônio do Itambé;MG;Leste de Minas;0;3160207
+Itaipé;MG;Leste de Minas;2;3132305
+Estrela Dalva;MG;Zona da Mata e Vertentes;0;3124609
+Ipiaçu;MG;Triângulo Mineiro e Alto Paranaíba;1;3131406
+Douradoquara;MG;Triângulo Mineiro e Alto Paranaíba;0;3123502
+Caiana;MG;Zona da Mata e Vertentes;1;3110103
+Inimutaba;MG;Central;0;3131109
+Paula Cândido;MG;Zona da Mata e Vertentes;0;3148301
+Carvalhópolis;MG;Sul de Minas;0;3114709
+Centralina;MG;Triângulo Mineiro e Alto Paranaíba;0;3115805
+Urucuia;MG;Norte de Minas;1;3170529
+Miravânia;MG;Norte de Minas;0;3142254
+Rubim;MG;Norte de Minas;1;3156601
+Gonçalves;MG;Sul de Minas;9;3127404
+Córrego Novo;MG;Leste de Minas;0;3120003
+São Tomás de Aquino;MG;Sul de Minas;2;3165107
+Corinto;MG;Central;3;3119104
+Malacacheta;MG;Leste de Minas;7;3139201
+Glaucilândia;MG;Norte de Minas;0;3127354
+São Thomé das Letras;MG;Sul de Minas;1;3165206
+Doresópolis;MG;Sul de Minas;1;3123403
+Ataléia;MG;Leste de Minas;1;3104700
+Antônio Dias;MG;Leste de Minas;1;3103009
+Olímpio Noronha;MG;Sul de Minas;0;3145505
+Cachoeira de Pajeú;MG;Norte de Minas;0;3102704
+São Domingos das Dores;MG;Leste de Minas;1;3160959
+Morro do Pilar;MG;Leste de Minas;0;3143708
+Belo Vale;MG;Central;1;3106408
+Goiabeira;MG;Leste de Minas;1;3127370
+São José da Varginha;MG;Central;0;3163102
+Vermelho Novo;MG;Zona da Mata e Vertentes;1;3171154
+Cachoeira Dourada;MG;Triângulo Mineiro e Alto Paranaíba;0;3109808
+Piau;MG;Zona da Mata e Vertentes;0;3150109
+Rochedo de Minas;MG;Zona da Mata e Vertentes;0;3156205
+Serranópolis de Minas;MG;Norte de Minas;0;3166956
+Chalé;MG;Zona da Mata e Vertentes;1;3116001
+São João das Missões;MG;Norte de Minas;0;3162450
+Divinésia;MG;Zona da Mata e Vertentes;1;3121902
+Coronel Murta;MG;Norte de Minas;1;3119500
+Lagoa dos Patos;MG;Norte de Minas;0;3137304
+Pequeri;MG;Zona da Mata e Vertentes;3;3149507
+Carangola;MG;Zona da Mata e Vertentes;23;3113305
+Desterro de Entre Rios;MG;Central;2;3121407
+São João do Pacuí;MG;Norte de Minas;0;3162658
+Novo Oriente de Minas;MG;Leste de Minas;0;3145356
+Pingo-d'Água;MG;Leste de Minas;2;3150539
+Vargem Alegre;MG;Leste de Minas;0;3170578
+Inhaúma;MG;Central;2;3131000
+Paiva;MG;Zona da Mata e Vertentes;1;3146602
+Tocos do Moji;MG;Sul de Minas;2;3169059
+Conceição da Barra de Minas;MG;Zona da Mata e Vertentes;0;3115201
+Volta Grande;MG;Zona da Mata e Vertentes;1;3172103
+São Tiago;MG;Zona da Mata e Vertentes;6;3165008
+Santana do Riacho;MG;Central;1;3159001
+Martins Soares;MG;Zona da Mata e Vertentes;5;3140530
+Passabém;MG;Leste de Minas;0;3147501
+Albertina;MG;Sul de Minas;5;3101409
+Naque;MG;Leste de Minas;1;3144359
+Santa Rita de Caldas;MG;Sul de Minas;2;3159209
+Serra da Saudade;MG;Central;2;3166600
+Bom Jesus do Galho;MG;Leste de Minas;2;3107802
+Gurinhatã;MG;Triângulo Mineiro e Alto Paranaíba;1;3129103
+Tapiraí;MG;Sul de Minas;0;3168200
+Comercinho;MG;Norte de Minas;1;3117009
+Guiricema;MG;Zona da Mata e Vertentes;1;3129004
+São Gonçalo do Pará;MG;Central;7;3161809
+Turmalina;MG;Norte de Minas;8;3169703
+Raposos;MG;Central;5;3153905
+Pedra do Anta;MG;Zona da Mata e Vertentes;1;3148806
+Paulistas;MG;Leste de Minas;2;3148400
+Ijaci;MG;Sul de Minas;6;3130408
+Itabira;MG;Leste de Minas;102;3131703
+Ibituruna;MG;Central;2;3130002
+Fernandes Tourinho;MG;Leste de Minas;2;3125804
+Olhos-d'Água;MG;Norte de Minas;0;3145455
+Lamim;MG;Zona da Mata e Vertentes;0;3137908
+Coronel Pacheco;MG;Zona da Mata e Vertentes;2;3119609
+Frei Gaspar;MG;Leste de Minas;0;3126802
+São Sebastião da Vargem Alegre;MG;Zona da Mata e Vertentes;1;3164431
+Espinosa;MG;Norte de Minas;5;3124302
+Brasilândia de Minas;MG;Triângulo Mineiro e Alto Paranaíba;3;3108552
+Itumirim;MG;Sul de Minas;0;3134301
+Itacarambi;MG;Norte de Minas;0;3132107
+Juramento;MG;Norte de Minas;1;3136801
+Indianópolis;MG;Triângulo Mineiro e Alto Paranaíba;2;3130705
+Novorizonte;MG;Norte de Minas;1;3145372
+Pouso Alto;MG;Sul de Minas;0;3152600
+Santa Bárbara do Monte Verde;MG;Zona da Mata e Vertentes;4;3157278
+Cônego Marinho;MG;Norte de Minas;0;3117836
+Santa Cruz de Salinas;MG;Norte de Minas;0;3157377
+Ingaí;MG;Sul de Minas;2;3130804
+Pedro Teixeira;MG;Zona da Mata e Vertentes;3;3149408
+Ubaí;MG;Norte de Minas;1;3170008
+Santa Helena de Minas;MG;Leste de Minas;0;3157658
+Josenópolis;MG;Norte de Minas;0;3136579
+Pedra Bonita;MG;Zona da Mata e Vertentes;0;3148756
+Joaquim Felício;MG;Central;4;3136405
+Claro dos Poções;MG;Norte de Minas;3;3116506
+Moeda;MG;Central;2;3142304
+Padre Paraíso;MG;Norte de Minas;6;3146305
+Araporã;MG;Triângulo Mineiro e Alto Paranaíba;1;3103751
+Miradouro;MG;Zona da Mata e Vertentes;1;3142106
+Rubelita;MG;Norte de Minas;1;3156502
+Ribeirão Vermelho;MG;Sul de Minas;2;3154705
+Santa Fé de Minas;MG;Norte de Minas;0;3157609
+Santa Rosa da Serra;MG;Triângulo Mineiro e Alto Paranaíba;0;3159704
+Alagoa;MG;Sul de Minas;2;3101300
+Piedade dos Gerais;MG;Central;2;3150406
+Fervedouro;MG;Zona da Mata e Vertentes;2;3125952
+Diogo de Vasconcelos;MG;Central;0;3121704
+Padre Carvalho;MG;Norte de Minas;0;3146255
+Orizânia;MG;Zona da Mata e Vertentes;0;3145877
+Ipaba;MG;Leste de Minas;10;3131158
+Santa Cruz do Escalvado;MG;Zona da Mata e Vertentes;0;3157401
+Desterro do Melo;MG;Zona da Mata e Vertentes;0;3121506
+Nova União;MG;Leste de Minas;3;3136603
+Delta;MG;Triângulo Mineiro e Alto Paranaíba;0;3121258
+Mathias Lobato;MG;Leste de Minas;1;3171501
+Itamarandiba;MG;Norte de Minas;6;3132503
+Fortuna de Minas;MG;Central;3;3126406
+Guarda-Mor;MG;Triângulo Mineiro e Alto Paranaíba;1;3128600
+Felício dos Santos;MG;Central;0;3125408
+São Pedro da União;MG;Sul de Minas;1;3163904
+São Vicente de Minas;MG;Sul de Minas;6;3165305
+Mamonas;MG;Norte de Minas;1;3139250
+Santana do Garambéu;MG;Zona da Mata e Vertentes;0;3158706
+Piedade de Ponte Nova;MG;Zona da Mata e Vertentes;1;3150208
+Montezuma;MG;Norte de Minas;2;3143450
+Santa Rita de Minas;MG;Leste de Minas;5;3159357
+Toledo;MG;Sul de Minas;2;3169109
+Funilândia;MG;Central;1;3127206
+Senador José Bento;MG;Sul de Minas;0;3165800
+São Sebastião do Anta;MG;Leste de Minas;0;3164472
+Prudente de Morais;MG;Central;4;3153608
+Itanhomi;MG;Leste de Minas;3;3133204
+Laranjal;MG;Zona da Mata e Vertentes;4;3138005
+Coromandel;MG;Triângulo Mineiro e Alto Paranaíba;6;3119302
+Poço Fundo;MG;Sul de Minas;7;3151701
+Mesquita;MG;Leste de Minas;0;3141702
+Perdigão;MG;Central;10;3149705
+Monjolos;MG;Central;0;3142502
+Santa Maria do Salto;MG;Norte de Minas;0;3158102
+Cantagalo;MG;Leste de Minas;1;3112059
+Prados;MG;Zona da Mata e Vertentes;5;3152709
+Santa Luzia;MG;Central;105;3157807
+Felisburgo;MG;Norte de Minas;0;3125606
+Camacho;MG;Central;1;3110400
+Uruana de Minas;MG;Norte de Minas;0;3170479
+Campanário;MG;Leste de Minas;1;3110806
+Catuti;MG;Norte de Minas;2;3115474
+Argirita;MG;Zona da Mata e Vertentes;1;3104403
+Francisco Sá;MG;Norte de Minas;1;3126703
+Aimorés;MG;Leste de Minas;5;3101102
+Santo Antônio do Grama;MG;Zona da Mata e Vertentes;1;3160108
+Pocrane;MG;Leste de Minas;1;3151909
+Faria Lemos;MG;Zona da Mata e Vertentes;0;3125309
+Lagoa Dourada;MG;Zona da Mata e Vertentes;6;3137403
+Eugenópolis;MG;Zona da Mata e Vertentes;1;3124906
+Ibiaí;MG;Norte de Minas;0;3129608
+Presidente Bernardes;MG;Zona da Mata e Vertentes;0;3153103
+Turvolândia;MG;Sul de Minas;0;3169802
+Barão de Monte Alto;MG;Zona da Mata e Vertentes;1;3105509
+Cruzeiro da Fortaleza;MG;Triângulo Mineiro e Alto Paranaíba;0;3120706
+Sem-Peixe;MG;Zona da Mata e Vertentes;0;3165560
+São Romão;MG;Norte de Minas;3;3164209
+Fronteira;MG;Triângulo Mineiro e Alto Paranaíba;1;3127008
+Cristina;MG;Sul de Minas;2;3120508
+Araxá;MG;Triângulo Mineiro e Alto Paranaíba;129;3104007
+Pintópolis;MG;Norte de Minas;0;3150570
+Monte Formoso;MG;Norte de Minas;1;3143153
+Marmelópolis;MG;Sul de Minas;0;3140407
+Jacuí;MG;Sul de Minas;5;3134806
+Catuji;MG;Leste de Minas;1;3115458
+Mata Verde;MG;Norte de Minas;0;3140555
+Periquito;MG;Leste de Minas;0;3149952
+Palmópolis;MG;Norte de Minas;0;3146750
+Lontra;MG;Norte de Minas;0;3138658
+Dores do Turvo;MG;Zona da Mata e Vertentes;2;3123304
+Central de Minas;MG;Leste de Minas;3;3115706
+São Geraldo da Piedade;MG;Leste de Minas;2;3161601
+Lima Duarte;MG;Zona da Mata e Vertentes;11;3138609
+Maravilhas;MG;Central;9;3139706
+Veríssimo;MG;Triângulo Mineiro e Alto Paranaíba;0;3171105
+Consolação;MG;Sul de Minas;0;3118502
+São Sebastião da Bela Vista;MG;Sul de Minas;0;3164407
+Descoberto;MG;Zona da Mata e Vertentes;3;3121308
+Jampruca;MG;Leste de Minas;0;3135076
+São Sebastião do Oeste;MG;Central;2;3164605
+Cláudio;MG;Central;32;3116605
+Nova Lima;MG;Central;450;3144805
+Oliveira;MG;Central;38;3145604
+Córrego Danta;MG;Sul de Minas;1;3119807
+Estrela do Sul;MG;Triângulo Mineiro e Alto Paranaíba;1;3124807
+Araponga;MG;Zona da Mata e Vertentes;0;3103702
+Onça de Pitangui;MG;Central;0;3145802
+Jaguaraçu;MG;Leste de Minas;3;3135001
+São João do Manhuaçu;MG;Zona da Mata e Vertentes;4;3162559
+Varjão de Minas;MG;Triângulo Mineiro e Alto Paranaíba;0;3170750
+Cana Verde;MG;Central;1;3111903
+Planura;MG;Triângulo Mineiro e Alto Paranaíba;3;3151602
+Nova Módica;MG;Leste de Minas;1;3144904
+Carandaí;MG;Zona da Mata e Vertentes;10;3113206
+Carvalhos;MG;Sul de Minas;1;3114808
+Coluna;MG;Leste de Minas;0;3116803
+Dionísio;MG;Leste de Minas;0;3121803
+São João do Manteninha;MG;Leste de Minas;0;3162575
+Três Marias;MG;Central;7;3169356
+Virgolândia;MG;Leste de Minas;1;3171907
+Santana de Cataguases;MG;Zona da Mata e Vertentes;0;3158409
+Canaã;MG;Zona da Mata e Vertentes;1;3111705
+Sete Lagoas;MG;Central;187;3167202
+Santana do Jacaré;MG;Central;0;3158805
+Recreio;MG;Zona da Mata e Vertentes;3;3154101
+Rio Paranaíba;MG;Triângulo Mineiro e Alto Paranaíba;5;3155504
+Rio Preto;MG;Zona da Mata e Vertentes;5;3155900
+Ritápolis;MG;Zona da Mata e Vertentes;11;3156106
+Betim;MG;Central;216;3106705
+Pavão;MG;Leste de Minas;2;3148509
+Leme do Prado;MG;Norte de Minas;2;3138351
+Buritis;MG;Norte de Minas;3;3109303
+Carlos Chagas;MG;Leste de Minas;4;3113701
+Capetinga;MG;Sul de Minas;2;3112406
+Conceição da Aparecida;MG;Sul de Minas;4;3117108
+Matozinhos;MG;Central;19;3141108
+Itaguara;MG;Central;21;3132206
+Sabará;MG;Central;68;3156700
+São João Batista do Glória;MG;Sul de Minas;4;3162203
+Baldim;MG;Central;1;3105004
+Tocantins;MG;Zona da Mata e Vertentes;5;3169000
+Simão Pereira;MG;Zona da Mata e Vertentes;1;3167509
+Água Boa;MG;Leste de Minas;2;3100609
+Ninheira;MG;Norte de Minas;1;3144656
+Dores de Guanhães;MG;Leste de Minas;0;3123106
+São José do Divino;MG;Leste de Minas;3;3163300
+Lassance;MG;Norte de Minas;1;3138104
+Bias Fortes;MG;Zona da Mata e Vertentes;0;3106804
+Icaraí de Minas;MG;Norte de Minas;0;3130051
+São João da Ponte;MG;Norte de Minas;6;3162401
+Belo Oriente;MG;Leste de Minas;8;3106309
+Augusto de Lima;MG;Central;2;3104809
+Sabinópolis;MG;Leste de Minas;2;3156809
+Galiléia;MG;Leste de Minas;0;3127305
+Luisburgo;MG;Zona da Mata e Vertentes;0;3138674
+Buenópolis;MG;Central;6;3109204
+Minduri;MG;Sul de Minas;0;3141900
+Itacambira;MG;Norte de Minas;0;3132008
+Acaiaca;MG;Zona da Mata e Vertentes;1;3100401
+Carmésia;MG;Leste de Minas;0;3113800
+São José do Mantimento;MG;Zona da Mata e Vertentes;1;3163607
+Carmo do Paranaíba;MG;Triângulo Mineiro e Alto Paranaíba;18;3114303
+Senador Cortes;MG;Zona da Mata e Vertentes;0;3165602
+Poté;MG;Leste de Minas;1;3152402
+Januária;MG;Norte de Minas;27;3135209
+Juruaia;MG;Sul de Minas;14;3136900
+Itapagipe;MG;Triângulo Mineiro e Alto Paranaíba;6;3133402
+Confins;MG;Central;7;3117876
+Luz;MG;Central;11;3138807
+Tiros;MG;Triângulo Mineiro e Alto Paranaíba;3;3168903
+Itaverava;MG;Central;1;3133907
+São Francisco de Sales;MG;Triângulo Mineiro e Alto Paranaíba;1;3161304
+Imbé de Minas;MG;Leste de Minas;1;3130556
+Santana dos Montes;MG;Central;0;3159100
+Angelândia;MG;Norte de Minas;1;3102852
+São João do Oriente;MG;Leste de Minas;4;3162609
+Cordislândia;MG;Sul de Minas;1;3119005
+Cristiano Otoni;MG;Central;0;3120409
+Pratinha;MG;Triângulo Mineiro e Alto Paranaíba;0;3153004
+Cristais;MG;Central;3;3120201
+Quartel Geral;MG;Central;3;3153707
+Pescador;MG;Leste de Minas;1;3150000
+Santo Antônio do Retiro;MG;Norte de Minas;1;3160454
+Capitão Andrade;MG;Leste de Minas;3;3112653
+Santa Rita de Ibitipoca;MG;Zona da Mata e Vertentes;1;3159407
+Santana do Manhuaçu;MG;Zona da Mata e Vertentes;3;3158904
+Ouro Verde de Minas;MG;Leste de Minas;2;3146206
+Bertópolis;MG;Leste de Minas;0;3106606
+Iguatama;MG;Sul de Minas;3;3130309
+São Gonçalo do Rio Preto;MG;Central;0;3125507
+Grão Mogol;MG;Norte de Minas;4;3127800
+Senhora dos Remédios;MG;Zona da Mata e Vertentes;3;3166204
+Urucânia;MG;Zona da Mata e Vertentes;0;3170503
+Presidente Juscelino;MG;Central;0;3153202
+Materlândia;MG;Leste de Minas;0;3140605
+Campestre;MG;Sul de Minas;24;3111002
+São Bento Abade;MG;Sul de Minas;1;3160801
+Jesuânia;MG;Sul de Minas;0;3135902
+Umburatiba;MG;Leste de Minas;0;3170305
+Pequi;MG;Central;1;3149606
+Córrego Fundo;MG;Central;7;3119955
+Guaxupé;MG;Sul de Minas;65;3128709
+Jeceaba;MG;Central;6;3135407
+Rodeiro;MG;Zona da Mata e Vertentes;5;3156304
+Coronel Fabriciano;MG;Leste de Minas;112;3119401
+Santo Antônio do Monte;MG;Central;41;3160405
+Bugre;MG;Leste de Minas;2;3109253
+São Lourenço;MG;Sul de Minas;57;3163706
+Perdões;MG;Central;17;3149903
+Alpercata;MG;Leste de Minas;5;3101805
+Aiuruoca;MG;Sul de Minas;4;3101201
+Conceição dos Ouros;MG;Sul de Minas;5;3117801
+Itamarati de Minas;MG;Zona da Mata e Vertentes;2;3132602
+Juatuba;MG;Central;10;3136652
+Santa Rita do Itueto;MG;Leste de Minas;0;3159506
+Matias Cardoso;MG;Norte de Minas;1;3140852
+Rio Pardo de Minas;MG;Norte de Minas;5;3155603
+Ilicínea;MG;Sul de Minas;4;3130507
+Juvenília;MG;Norte de Minas;0;3136959
+São Sebastião do Rio Verde;MG;Sul de Minas;0;3164902
+Frei Inocêncio;MG;Leste de Minas;6;3126901
+Frei Lagonegro;MG;Leste de Minas;0;3126950
+Marliéria;MG;Leste de Minas;1;3140308
+Virginópolis;MG;Leste de Minas;5;3171808
